@@ -66,7 +66,7 @@
 
 Cash Flow Portal provides real‑estate investment management and fund administration software that streamlines capital raising, accounting, and property management in a single unified platform. It enables investors and managers to accelerate fundraising, track portfolio performance, and automate back‑office operations, delivering transparency and efficiency for real‑estate funds and projects.
 
-**Areas:** Company · RealEstate · Investment · FundManagement · SaaS · FinTech
+**Areas:** Company · Real Estate · Investment · Fund Management · Software-as-a-Service · Fintech
 
 ## Cash Flow Portal on APIs.io
 
@@ -101,7 +101,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 17.1** — emerging · rubric 0.35.0 · scored 2026-12-14
+**Kin Score 17.2** — emerging · rubric 0.30.0 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
@@ -109,17 +109,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 9.5 |
-| Developer ergonomics | 2.3 |
+| Developer ergonomics | 2.4 |
 | Access clarity | 51.5 |
 
-**Agent readiness 21.9** — agent-aware
+**Agent readiness 18.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -142,8 +142,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
-| Oss Agent Tooling | na |
-| Cli | na |
 
 **Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
 
